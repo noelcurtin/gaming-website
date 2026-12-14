@@ -19,8 +19,32 @@
     <script src="script.js" defer></script>
   </head>
   <body>
-    <header>
-      <!-- Navigation will go here -->
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#home" class="site-logo"> PLAYFORGE </a>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#discover">Discover</a></li>
+          <li><a href="#tournaments">Tournaments</a></li>
+          <li><a href="#community">Community</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+
+        <a href="#newsletter" class="nav-cta"> Join Now </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
     </header>
 
     <main>
