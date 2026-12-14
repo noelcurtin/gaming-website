@@ -13,7 +13,7 @@
 
   /* Accent colours */
   --color-orange: #ff5a24;
-  --color-yellow: #ffc928;
+  --color-yellow: #f5be3b;
   --color-red: #e62955;
   --color-cyan: #00c9e8;
   --color-teal: #087f83;
@@ -149,7 +149,7 @@ small {
   transition:
     background-color 0.2s ease,
     transform 0.2s ease;
-  border-radius: 12px;
+  border-radius: 4px;
   text-align: center;
   justify-self: end;
   text-wrap: nowrap;
@@ -220,4 +220,110 @@ small {
     padding: 0.55rem 1rem;
     font-size: 0.8rem;
   }
+}
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+.hero {
+  display: flex;
+  align-items: flex-start;
+  min-height: 650px;
+  padding: 5rem 8%;
+}
+
+.hero-content {
+  max-width: 600px;
+  margin-top: 9.5rem;
+}
+
+.hero-eyebrow {
+  color: var(--color-cyan);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  margin-bottom: 0.75rem;
+  text-shadow: 0 0 12px rgba(0, 201, 232, 0.45);
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 4.5vw, 4.75rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.hero h1 span {
+  display: block;
+  color: var(--color-orange);
+}
+
+.hero-description {
+  max-width: 480px;
+  margin-top: 1.5rem;
+  color: var(--color-text-muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 0.85rem 1.75rem;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.hero-btn-primary {
+  background-color: var(--color-orange);
+  color: var(--color-background);
+}
+
+.hero-btn-primary:hover {
+  background-color: var(--color-yellow);
+  transform: translateY(-3px);
+}
+
+.hero-btn-secondary {
+  border-color: var(--color-text-muted);
+  color: var(--color-text);
+}
+
+.hero-btn-secondary:hover {
+  border-color: var(--color-cyan);
+  color: var(--color-cyan);
+  transform: translateY(-3px);
+}
+
+.hero-background {
+  min-height: 100vh;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(17, 19, 33, 0.95) 0%,
+      rgba(17, 19, 33, 0.8) 30%,
+      rgba(17, 19, 33, 0.2) 65%,
+      transparent 100%
+    ),
+    url("images/hero-character.png");
+  background-size: cover;
+  background-position: center 40%;
+  background-repeat: no-repeat;
 }
