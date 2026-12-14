@@ -152,6 +152,7 @@ small {
   border-radius: 12px;
   text-align: center;
   justify-self: end;
+  text-wrap: nowrap;
 }
 
 .nav-cta:hover {
@@ -188,10 +189,27 @@ small {
   .nav-links {
     display: none;
     grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .nav-links.active {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+    padding: 1.5rem 0 0.5rem;
+    grid-row: 2;
+  }
+
+  .nav-cta {
+    grid-column: 2;
+    grid-row: 1;
   }
 
   .menu-toggle {
     display: flex;
+    grid-column: 3;
+    grid-row: 1;
   }
 
   .site-logo {
