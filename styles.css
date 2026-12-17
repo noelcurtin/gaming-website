@@ -12,10 +12,10 @@
   --color-text-muted: #a7a9b5;
 
   /* Accent colours */
-  --color-orange: #ff5a24;
-  --color-yellow: #f5be3b;
+  --color-orange: #ff762e;
+  --color-yellow: #ffc247;
   --color-red: #e62955;
-  --color-cyan: #00c9e8;
+  --color-blue: #00b8f0;
   --color-teal: #087f83;
   --color-purple: #843dab;
 
@@ -239,12 +239,12 @@ small {
 }
 
 .hero-eyebrow {
-  color: var(--color-cyan);
+  color: var(--color-blue);
   font-size: 1.05rem;
   font-weight: 700;
   letter-spacing: 0.15em;
   margin-bottom: 0.75rem;
-  text-shadow: 0 0 12px rgba(0, 201, 232, 0.45);
+  text-shadow: 0 0 12px rgba(0, 184, 240, 0.45);
 }
 
 .hero h1 {
@@ -307,8 +307,8 @@ small {
 }
 
 .hero-btn-secondary:hover {
-  border-color: var(--color-cyan);
-  color: var(--color-cyan);
+  border-color: var(--color-blue);
+  color: var(--color-blue);
   transform: translateY(-3px);
 }
 
@@ -317,15 +317,21 @@ small {
   background-image:
     linear-gradient(
       90deg,
-      rgba(17, 19, 33, 0.95) 0%,
-      rgba(17, 19, 33, 0.8) 30%,
-      rgba(17, 19, 33, 0.2) 65%,
+      rgba(17, 19, 33, 0.92) 0%,
+      rgba(17, 19, 33, 0.75) 27.5%,
+      rgba(17, 19, 33, 0.15) 62.5%,
       transparent 100%
     ),
     url("images/hero-character.png");
   background-size: cover;
-  background-position: center 40%;
+  background-position: 65% 40%;
   background-repeat: no-repeat;
+}
+
+@media (max-width: 880px) {
+  .hero-background {
+    background-position: 75% 40%;
+  }
 }
 
 /* ========================================
@@ -377,7 +383,7 @@ small {
 /* About content */
 
 .about-eyebrow {
-  color: var(--color-cyan);
+  color: var(--color-blue);
   font-size: 0.9rem;
   font-weight: 700;
   letter-spacing: 0.15em;
