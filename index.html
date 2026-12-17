@@ -19,36 +19,36 @@
     <script src="script.js" defer></script>
   </head>
   <body>
-    <div class="hero-background">
-      <header class="site-header">
-        <nav class="site-nav" aria-label="Main navigation">
-          <a href="#home" class="site-logo"> PLAYFORGE </a>
+    <main>
+      <div class="hero-background">
+        <header class="site-header">
+          <nav class="site-nav" aria-label="Main navigation">
+            <a href="#home" class="site-logo"> PLAYFORGE </a>
 
-          <ul class="nav-links" id="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#discover">Discover</a></li>
-            <li><a href="#tournaments">Tournaments</a></li>
-            <li><a href="#community">Community</a></li>
-            <li><a href="#about">About</a></li>
-          </ul>
+            <ul class="nav-links" id="nav-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#discover">Discover</a></li>
+              <li><a href="#tournaments">Tournaments</a></li>
+              <li><a href="#community">Community</a></li>
+              <li><a href="#about">About</a></li>
+            </ul>
 
-          <a href="#newsletter" class="nav-cta"> Join Now </a>
+            <a href="#newsletter" class="nav-cta"> Join Now </a>
 
-          <button
-            class="menu-toggle"
-            type="button"
-            aria-label="Open navigation menu"
-            aria-expanded="false"
-            aria-controls="nav-links"
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
-        </nav>
-      </header>
+            <button
+              class="menu-toggle"
+              type="button"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              aria-controls="nav-links"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </nav>
+        </header>
 
-      <main>
         <!-- HERO SECTION -->
         <section class="hero" id="home">
           <div class="hero-content">
@@ -71,8 +71,76 @@
             </div>
           </div>
         </section>
-      </main>
-    </div>
+      </div>
+
+      <section class="about" id="about">
+        <div class="about-container">
+          <!-- Left: Image composition -->
+          <div class="about-visual">
+            <div class="about-image about-image-primary">
+              <img
+                src="images/about-gaming-1.png"
+                alt="Close-up of a futuristic character wearing an orange visor and white-and-gray armor."
+              />
+            </div>
+
+            <div class="about-image about-image-secondary">
+              <img
+                src="images/about-gaming-2.png"
+                alt="Futuristic armored character crouching on a rooftop above a neon-lit city at night."
+              />
+            </div>
+          </div>
+
+          <!-- Right: About content -->
+          <div class="about-content">
+            <p class="about-eyebrow">ABOUT PLAYFORGE</p>
+
+            <h2>ENTER THE NEXT LEVEL OF GAMING</h2>
+
+            <p class="about-description">
+              Gaming is more than just playing. It's about discovering new experiences, challenging
+              yourself, and connecting with people who share your passion. PlayForge brings players
+              together through games, competition, and community.
+            </p>
+
+            <div class="about-features">
+              <div class="about-feature">
+                <div class="about-feature-heading">
+                  <img
+                    class="about-feature-icon"
+                    src="images/controller.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <h3>IMMERSIVE PLAY</h3>
+                </div>
+                <p>Discover experiences that keep you coming back for more.</p>
+              </div>
+
+              <div class="about-feature">
+                <div class="about-feature-heading">
+                  <img
+                    class="about-feature-icon about-feature-icon-trophy"
+                    src="images/trophy.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <h3>COMPETE & CONNECT</h3>
+                </div>
+                <p>Challenge other players and build lasting connections.</p>
+              </div>
+            </div>
+
+            <ul class="about-benefits">
+              <li>Explore games across multiple platforms</li>
+              <li>Take part in competitive tournaments</li>
+              <li>Connect with a community of fellow players</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
 
     <footer>
       <!-- Footer content will go here -->
